@@ -1,11 +1,9 @@
 #!/bin/bash
 #SBATCH --account=def-sushant
-#SBATCH --nodes=1 # specify number of gpus
+#SBATCH --nodes=1
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=64G # MEMORY PER NODE
 #SBATCH --time=1:00:00 # hrs:mins:secs
-#SBATCH --mail-type=ALL
-#SBATCH --mail-user=alexanderturco1@gmail.com # sends me an email once done
 #SBATCH --job-name=extract_centromeres_chm13
 #SBATCH --output=extract_centromeres_chm13.o
 #SBATCH --error=extract_centromeres_chm13.e

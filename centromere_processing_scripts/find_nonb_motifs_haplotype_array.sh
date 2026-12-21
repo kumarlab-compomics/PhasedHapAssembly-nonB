@@ -4,8 +4,6 @@
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=60G
 #SBATCH --time=2:00:00
-#SBATCH --mail-type=ALL
-#SBATCH --mail-user=alexanderturco1@gmail.com
 #SBATCH --output=find_nonb_motifs_hap1_%A_%a.o
 #SBATCH --error=find_nonb_motifs_hap1_%A_%a.e
 #SBATCH --array=0-31   # Modify this based on the number of samples

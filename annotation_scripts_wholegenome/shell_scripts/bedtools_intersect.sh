@@ -1,11 +1,9 @@
 #!/bin/bash
 #SBATCH --account=def-sushant
-#SBATCH --nodes=1 #specify number of gpus
+#SBATCH --nodes=1
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=120G # MEMORY PER NODE
 #SBATCH --time=3:00:00 #hrs:mins:secs
-#SBATCH --mail-type=ALL
-#SBATCH --mail-user=alexanderturco1@gmail.com #sends me an email once done
 #SBATCH --job-name=bedtools_intersect
 #SBATCH --output=bedtools_intersect.o
 #SBATCH --error=bedtools_intersect.e

@@ -4,8 +4,6 @@
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=48G
 #SBATCH --time=24:00:00
-#SBATCH --mail-type=ALL
-#SBATCH --mail-user=alexanderturco1@gmail.com
 #SBATCH --job-name=run_phased_hap_alignment_fasta
 #SBATCH --output=run_phased_hap_alignment_fasta.o
 #SBATCH --error=run_phased_hap_alignment_fasta.e

@@ -4,8 +4,6 @@
 #SBATCH --cpus-per-task=12
 #SBATCH --mem=80G
 #SBATCH --time=15:00:00
-#SBATCH --mail-type=ALL
-#SBATCH --mail-user=alexanderturco1@gmail.com
 #SBATCH --output=run_quadron_%A_%a.o
 #SBATCH --error=run_quadron_%A_%a.e
 #SBATCH --array=0-129  # Modify this based on the number of directories

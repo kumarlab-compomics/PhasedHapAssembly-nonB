@@ -62,7 +62,7 @@ def process_file_in_chunks(input_file, output_folder, num_cores=NUM_CORES, chunk
     print(f"Processed file saved to: {output_file}")
 
 def main():
-    root_folder = "/home/alextu/scratch/home/alextu/scratch/chm13/verkko_batch123_nonb_annotations_aligned_chm13"
+    root_folder = "/home/alextu/scratch/chm13/verkko_batch123_nonb_annotations_aligned_chm13"
     all_files = []
     for dirpath, dirnames, filenames in os.walk(root_folder):
         for fname in filenames:

@@ -4,8 +4,6 @@
 #SBATCH --cpus-per-task=30
 #SBATCH --mem=120G
 #SBATCH --time=48:00:00
-#SBATCH --mail-type=ALL
-#SBATCH --mail-user=alexanderturco1@gmail.com
 #SBATCH --job-name=extract_flanks_newest
 #SBATCH --output=extract_flanks_newest_arrayjob%A_%a.o
 #SBATCH --error=extract_flanks_newest_arrayjob%A_%a.e

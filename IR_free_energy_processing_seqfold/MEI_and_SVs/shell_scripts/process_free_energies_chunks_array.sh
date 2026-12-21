@@ -1,18 +1,17 @@
 #!/bin/bash
 #SBATCH --account=def-sushant
-#SBATCH --nodes=1 #specify number of gpus
+#SBATCH --nodes=1
 #SBATCH --cpus-per-task=32
 #SBATCH --mem=150G # MEMORY PER NODE
 #SBATCH --time=2:00:00 #hrs:mins:secs
-#SBATCH --mail-type=ALL
-#SBATCH --mail-user=alexanderturco1@gmail.com #sends me an email once done
-#SBATCH --job-name=create_density_plots
-#SBATCH --output=create_density_plots.o
-#SBATCH --error=create_density_plots.e
+#SBATCH --job-name=mei_sv_free_energies
+#SBATCH --output=mei_sv_free_energies_%A_%a.o
+#SBATCH --error=mei_sv_free_energies_%A_%a.e
 #SBATCH --array=0-129
 
 
 module load python/3.11
 module load scipy-stack
 
-python /home/alextu/scratch/process_free_energies_chunks_array.py $SLURM_ARRAY_TASK_ID
+repo_root="${PHASED_HAP_ROOT:-${SLURM_SUBMIT_DIR:-$PWD}}"
+python "$repo_root/IR_free_energy_processing_seqfold/MEI_and_SVs/process_free_energies_chunks_array.py" "${SLURM_ARRAY_TASK_ID:?Slurm array task ID required}"

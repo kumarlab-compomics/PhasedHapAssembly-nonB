@@ -8,7 +8,8 @@ target_start = 36675000
 target_end = 36682000
 
 # === Annotation File ===
-annotation_file = "/home/alextu/projects/def-sushant/alextu/PhasedHapAssembly-nonB/analysis_scripts/Biological regions  aggregate  NCBI RefSeq Annotation GCF_000001405.40-RS_2024_08.BED"
+annotation_file = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                               "Biological regions  aggregate  NCBI RefSeq Annotation GCF_000001405.40-RS_2024_08.BED")
 annotations = pd.read_csv(annotation_file, sep="\t", header=None,
                           names=["chrom", "start", "end", "feature", "score", "strand"])
 
