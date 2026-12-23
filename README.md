@@ -1,8 +1,26 @@
 # PhasedHapAssembly-nonB
 
-**[Original preprint](https://www.biorxiv.org/content/10.64898/2026.03.05.709836v1.full)**
+## Citation
 
-Alexander Turco, Nadejda B. Boev, and Sushant Kumar. *Diversity and Genomic Organization of Non-B DNA Motifs in Haplotype-Resolved Human Genome Assemblies*. bioRxiv, March 7, 2026.
+If you use this code in your research, please cite our paper in *Genome Research*.
+
+> Turco A, Boev NB, Kumar S. 2026. Diversity and genomic organization of non-B DNA motifs in haplotype-resolved human genome assemblies. *Genome Res* doi: [10.1101/gr.282171.126](https://doi.org/10.1101/gr.282171.126).
+
+**BibTeX**
+
+```bibtex
+@article{Turco2026NonBDNA,
+  author  = {Turco, Alexander and Boev, Nadejda B. and Kumar, Sushant},
+  title   = {Diversity and genomic organization of {non-B DNA} motifs in haplotype-resolved human genome assemblies},
+  journal = {Genome Research},
+  year    = {2026},
+  doi     = {10.1101/gr.282171.126}
+}
+```
+
+**Original preprint** — [bioRxiv, version 1 (March 7, 2026)](https://www.biorxiv.org/content/10.64898/2026.03.05.709836v1.full)
+
+## Overview
 
 We analyzed **130 haplotype-resolved genome assemblies from 65 individuals** provided by the Human Genome Structural Variation Consortium (HGSVC). The six classes of non-B DNA motifs we studied were inverted repeats (IRs), mirror repeats (MRs), direct repeats (DRs), A-phased repeats (APRs), G-quadruplexes (G4s), and Z-DNA motifs.
 
